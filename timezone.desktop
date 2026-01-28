@@ -1,0 +1,19 @@
+[Desktop Entry]
+Name=Timezone
+Comment=Show time in configured time zones
+Type=Service
+Icon=preferences-system-time
+X-KDE-ServiceTypes=Plasma/Runner
+X-KDE-PluginInfo-Name=timezone
+X-KDE-PluginInfo-Version=1.0
+X-KDE-PluginInfo-License=MIT
+X-KDE-PluginInfo-EnabledByDefault=true
+X-KDE-ConfigModule=kf6/krunner/kcms/kcm_krunner_timezone
+X-Plasma-API=DBus2
+X-Plasma-DBusRunner-Service=org.kde.krunner.timezone
+X-Plasma-DBusRunner-Path=/TimezoneRunner
+X-Plasma-Request-Actions-Once=true
+X-Plasma-Runner-Min-Letter-Count=1
+X-Runner-DefaultTriggerWords=timezone
+X-Plasma-Runner-Syntaxes=:q:
+X-Plasma-Runner-Syntax-Descriptions=Show configured time zones for :q:

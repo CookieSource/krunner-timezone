@@ -1,0 +1,9 @@
+{
+  "KPlugin": {
+    "Id": "kcm_krunner_timezone",
+    "Name": "Timezone Runner",
+    "Description": "Configure time zones for the timezone runner",
+    "Version": "1.0",
+    "License": "MIT"
+  }
+}

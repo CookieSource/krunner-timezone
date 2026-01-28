@@ -1,0 +1,6 @@
+[timezone]
+# Keyword used to trigger the runner (e.g. "timezone").
+keyword = timezone
+# Time zones to show. Use IANA names like "Europe/London".
+# Separate multiple entries with commas, spaces, or new lines.
+zones = UTC

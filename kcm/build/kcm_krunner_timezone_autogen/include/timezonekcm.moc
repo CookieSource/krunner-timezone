@@ -1,0 +1,224 @@
+/****************************************************************************
+** Meta object code from reading C++ file 'timezonekcm.cpp'
+**
+** Created by: The Qt Meta Object Compiler version 69 (Qt 6.10.1)
+**
+** WARNING! All changes made in this file will be lost!
+*****************************************************************************/
+
+#include <QtCore/qmetatype.h>
+#include <QtCore/qplugin.h>
+
+#include <QtCore/qtmochelpers.h>
+
+#include <memory>
+
+
+#include <QtCore/qxptype_traits.h>
+#if !defined(Q_MOC_OUTPUT_REVISION)
+#error "The header file 'timezonekcm.cpp' doesn't include <QObject>."
+#elif Q_MOC_OUTPUT_REVISION != 69
+#error "This file was generated using the moc from 6.10.1. It"
+#error "cannot be used with the include files from this version of Qt."
+#error "(The moc has changed too much.)"
+#endif
+
+#ifndef Q_CONSTINIT
+#define Q_CONSTINIT
+#endif
+
+QT_WARNING_PUSH
+QT_WARNING_DISABLE_DEPRECATED
+QT_WARNING_DISABLE_GCC("-Wuseless-cast")
+namespace {
+struct qt_meta_tag_ZN11TimezoneKcmE_t {};
+} // unnamed namespace
+
+template <> constexpr inline auto TimezoneKcm::qt_create_metaobjectdata<qt_meta_tag_ZN11TimezoneKcmE_t>()
+{
+    namespace QMC = QtMocConstants;
+    QtMocHelpers::StringRefStorage qt_stringData {
+        "TimezoneKcm"
+    };
+
+    QtMocHelpers::UintData qt_methods {
+    };
+    QtMocHelpers::UintData qt_properties {
+    };
+    QtMocHelpers::UintData qt_enums {
+    };
+    return QtMocHelpers::metaObjectData<TimezoneKcm, qt_meta_tag_ZN11TimezoneKcmE_t>(QMC::MetaObjectFlag{}, qt_stringData,
+            qt_methods, qt_properties, qt_enums);
+}
+Q_CONSTINIT const QMetaObject TimezoneKcm::staticMetaObject = { {
+    QMetaObject::SuperData::link<KCModule::staticMetaObject>(),
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN11TimezoneKcmE_t>.stringdata,
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN11TimezoneKcmE_t>.data,
+    qt_static_metacall,
+    nullptr,
+    qt_staticMetaObjectRelocatingContent<qt_meta_tag_ZN11TimezoneKcmE_t>.metaTypes,
+    nullptr
+} };
+
+void TimezoneKcm::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
+{
+    auto *_t = static_cast<TimezoneKcm *>(_o);
+    (void)_t;
+    (void)_c;
+    (void)_id;
+    (void)_a;
+}
+
+const QMetaObject *TimezoneKcm::metaObject() const
+{
+    return QObject::d_ptr->metaObject ? QObject::d_ptr->dynamicMetaObject() : &staticMetaObject;
+}
+
+void *TimezoneKcm::qt_metacast(const char *_clname)
+{
+    if (!_clname) return nullptr;
+    if (!strcmp(_clname, qt_staticMetaObjectStaticContent<qt_meta_tag_ZN11TimezoneKcmE_t>.strings))
+        return static_cast<void*>(this);
+    return KCModule::qt_metacast(_clname);
+}
+
+int TimezoneKcm::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
+{
+    _id = KCModule::qt_metacall(_c, _id, _a);
+    return _id;
+}
+namespace {
+struct qt_meta_tag_ZN28kcm_krunner_timezone_factoryE_t {};
+} // unnamed namespace
+
+template <> constexpr inline auto kcm_krunner_timezone_factory::qt_create_metaobjectdata<qt_meta_tag_ZN28kcm_krunner_timezone_factoryE_t>()
+{
+    namespace QMC = QtMocConstants;
+    QtMocHelpers::StringRefStorage qt_stringData {
+        "kcm_krunner_timezone_factory"
+    };
+
+    QtMocHelpers::UintData qt_methods {
+    };
+    QtMocHelpers::UintData qt_properties {
+    };
+    QtMocHelpers::UintData qt_enums {
+    };
+    return QtMocHelpers::metaObjectData<kcm_krunner_timezone_factory, qt_meta_tag_ZN28kcm_krunner_timezone_factoryE_t>(QMC::MetaObjectFlag{}, qt_stringData,
+            qt_methods, qt_properties, qt_enums);
+}
+Q_CONSTINIT const QMetaObject kcm_krunner_timezone_factory::staticMetaObject = { {
+    QMetaObject::SuperData::link<KPluginFactory::staticMetaObject>(),
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN28kcm_krunner_timezone_factoryE_t>.stringdata,
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN28kcm_krunner_timezone_factoryE_t>.data,
+    qt_static_metacall,
+    nullptr,
+    qt_staticMetaObjectRelocatingContent<qt_meta_tag_ZN28kcm_krunner_timezone_factoryE_t>.metaTypes,
+    nullptr
+} };
+
+void kcm_krunner_timezone_factory::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
+{
+    auto *_t = static_cast<kcm_krunner_timezone_factory *>(_o);
+    (void)_t;
+    (void)_c;
+    (void)_id;
+    (void)_a;
+}
+
+const QMetaObject *kcm_krunner_timezone_factory::metaObject() const
+{
+    return QObject::d_ptr->metaObject ? QObject::d_ptr->dynamicMetaObject() : &staticMetaObject;
+}
+
+void *kcm_krunner_timezone_factory::qt_metacast(const char *_clname)
+{
+    if (!_clname) return nullptr;
+    if (!strcmp(_clname, qt_staticMetaObjectStaticContent<qt_meta_tag_ZN28kcm_krunner_timezone_factoryE_t>.strings))
+        return static_cast<void*>(this);
+    if (!strcmp(_clname, "org.kde.KPluginFactory"))
+        return static_cast< KPluginFactory*>(this);
+    return KPluginFactory::qt_metacast(_clname);
+}
+
+int kcm_krunner_timezone_factory::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
+{
+    _id = KPluginFactory::qt_metacall(_c, _id, _a);
+    return _id;
+}
+
+#ifdef QT_MOC_EXPORT_PLUGIN_V2
+static constexpr unsigned char qt_pluginMetaDataV2_kcm_krunner_timezone_factory[] = {
+    0xbf, 
+    // "IID"
+    0x02,  0x76,  'o',  'r',  'g',  '.',  'k',  'd', 
+    'e',  '.',  'K',  'P',  'l',  'u',  'g',  'i', 
+    'n',  'F',  'a',  'c',  't',  'o',  'r',  'y', 
+    // "className"
+    0x03,  0x78,  0x1c,  'k',  'c',  'm',  '_',  'k', 
+    'r',  'u',  'n',  'n',  'e',  'r',  '_',  't', 
+    'i',  'm',  'e',  'z',  'o',  'n',  'e',  '_', 
+    'f',  'a',  'c',  't',  'o',  'r',  'y', 
+    // "MetaData"
+    0x04,  0xa1,  0x67,  'K',  'P',  'l',  'u',  'g', 
+    'i',  'n',  0xa5,  0x6b,  'D',  'e',  's',  'c', 
+    'r',  'i',  'p',  't',  'i',  'o',  'n',  0x78, 
+    0x2c,  'C',  'o',  'n',  'f',  'i',  'g',  'u', 
+    'r',  'e',  ' ',  't',  'i',  'm',  'e',  ' ', 
+    'z',  'o',  'n',  'e',  's',  ' ',  'f',  'o', 
+    'r',  ' ',  't',  'h',  'e',  ' ',  't',  'i', 
+    'm',  'e',  'z',  'o',  'n',  'e',  ' ',  'r', 
+    'u',  'n',  'n',  'e',  'r',  0x62,  'I',  'd', 
+    0x74,  'k',  'c',  'm',  '_',  'k',  'r',  'u', 
+    'n',  'n',  'e',  'r',  '_',  't',  'i',  'm', 
+    'e',  'z',  'o',  'n',  'e',  0x67,  'L',  'i', 
+    'c',  'e',  'n',  's',  'e',  0x63,  'M',  'I', 
+    'T',  0x64,  'N',  'a',  'm',  'e',  0x6f,  'T', 
+    'i',  'm',  'e',  'z',  'o',  'n',  'e',  ' ', 
+    'R',  'u',  'n',  'n',  'e',  'r',  0x67,  'V', 
+    'e',  'r',  's',  'i',  'o',  'n',  0x63,  '1', 
+    '.',  '0', 
+    0xff, 
+};
+QT_MOC_EXPORT_PLUGIN_V2(kcm_krunner_timezone_factory, kcm_krunner_timezone_factory, qt_pluginMetaDataV2_kcm_krunner_timezone_factory)
+#else
+QT_PLUGIN_METADATA_SECTION
+Q_CONSTINIT static constexpr unsigned char qt_pluginMetaData_kcm_krunner_timezone_factory[] = {
+    'Q', 'T', 'M', 'E', 'T', 'A', 'D', 'A', 'T', 'A', ' ', '!',
+    // metadata version, Qt version, architectural requirements
+    0, QT_VERSION_MAJOR, QT_VERSION_MINOR, qPluginArchRequirements(),
+    0xbf, 
+    // "IID"
+    0x02,  0x76,  'o',  'r',  'g',  '.',  'k',  'd', 
+    'e',  '.',  'K',  'P',  'l',  'u',  'g',  'i', 
+    'n',  'F',  'a',  'c',  't',  'o',  'r',  'y', 
+    // "className"
+    0x03,  0x78,  0x1c,  'k',  'c',  'm',  '_',  'k', 
+    'r',  'u',  'n',  'n',  'e',  'r',  '_',  't', 
+    'i',  'm',  'e',  'z',  'o',  'n',  'e',  '_', 
+    'f',  'a',  'c',  't',  'o',  'r',  'y', 
+    // "MetaData"
+    0x04,  0xa1,  0x67,  'K',  'P',  'l',  'u',  'g', 
+    'i',  'n',  0xa5,  0x6b,  'D',  'e',  's',  'c', 
+    'r',  'i',  'p',  't',  'i',  'o',  'n',  0x78, 
+    0x2c,  'C',  'o',  'n',  'f',  'i',  'g',  'u', 
+    'r',  'e',  ' ',  't',  'i',  'm',  'e',  ' ', 
+    'z',  'o',  'n',  'e',  's',  ' ',  'f',  'o', 
+    'r',  ' ',  't',  'h',  'e',  ' ',  't',  'i', 
+    'm',  'e',  'z',  'o',  'n',  'e',  ' ',  'r', 
+    'u',  'n',  'n',  'e',  'r',  0x62,  'I',  'd', 
+    0x74,  'k',  'c',  'm',  '_',  'k',  'r',  'u', 
+    'n',  'n',  'e',  'r',  '_',  't',  'i',  'm', 
+    'e',  'z',  'o',  'n',  'e',  0x67,  'L',  'i', 
+    'c',  'e',  'n',  's',  'e',  0x63,  'M',  'I', 
+    'T',  0x64,  'N',  'a',  'm',  'e',  0x6f,  'T', 
+    'i',  'm',  'e',  'z',  'o',  'n',  'e',  ' ', 
+    'R',  'u',  'n',  'n',  'e',  'r',  0x67,  'V', 
+    'e',  'r',  's',  'i',  'o',  'n',  0x63,  '1', 
+    '.',  '0', 
+    0xff, 
+};
+QT_MOC_EXPORT_PLUGIN(kcm_krunner_timezone_factory, kcm_krunner_timezone_factory)
+#endif  // QT_MOC_EXPORT_PLUGIN_V2
+
+QT_WARNING_POP
